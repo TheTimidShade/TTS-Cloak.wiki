@@ -1,0 +1,3 @@
+- [Script version install instructions](https://github.com/TheTimidShade/Timid-Cloak/wiki/Script-version-install-instructions)
+- [Available settings](https://github.com/TheTimidShade/Timid-Cloak/wiki/Available-settings)
+- [Function documentation](https://github.com/TheTimidShade/Timid-Cloak/wiki/Function-documentation)
